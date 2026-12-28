@@ -1,0 +1,18 @@
+module
+
+public import ComplexityExponent.Statement
+public import ComplexityExponent.Words
+public import ComplexityExponent.Sequence
+public import ComplexityExponent.Basics
+public import ComplexityExponent.Records
+public import ComplexityExponent.Occurrences
+public import ComplexityExponent.Pressure
+public import ComplexityExponent.Density
+public import ComplexityExponent.Counting
+public import ComplexityExponent.Exponent
+public import ComplexityExponent.RightSpecial
+public import ComplexityExponent.Language
+public import ComplexityExponent.Derivative
+public import ComplexityExponent.SmoothWords
+public import ComplexityExponent.SmoothCount
+public import ComplexityExponent.Main

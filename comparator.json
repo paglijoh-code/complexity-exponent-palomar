@@ -1,0 +1,14 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Kolakoski.existsUnique_isKolakoski",
+    "Kolakoski.tendsto_upperBanachDensity",
+    "Kolakoski.complexity_exponent",
+    "Kolakoski.denseLanguage_subset_recurrentLanguage",
+    "Kolakoski.intermediate_exponent"
+  ],
+  "definition_names": [],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+  "enable_nanoda": true
+}

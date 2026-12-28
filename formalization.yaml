@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "The complexity exponent of the Kolakoski sequence exists"
+  description: >-
+    The Kolakoski sequence 1, 2, 2, 1, 1, 2, 1, 2, 2, 1, ... is the sequence over {1, 2} that begins with 1
+    and is its own sequence of run lengths. Let p(n) be the number of different words of length n that occur
+    in it. This project proves that log p(n) / log n converges. The limit 1 + d is the same if only the words
+    are counted whose starting positions have positive upper Banach density, and there are at least
+    c n^(1+d) / log(2n) such words for every n >= 1. The number d is the only nonnegative zero of a pressure
+    function formed from the iterated run expansions that occur in the sequence, and it is at most the
+    corresponding number for all smooth words. No hypothesis on the sequence is used. The value of d is not
+    determined, and d = 0 is not excluded. Discovery, paper and Lean files were made with AI tools, directed
+    by the author. No person has checked the proof line by line.
+  authors:
+    - "Johnny Paglino"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Johnny Paglino"
+
+classification:
+  arxiv: ["math.CO", "math.DS"]
+  msc2020: ["68R15", "37B10", "11B83"]
+
+sources:
+  - title: "The complexity exponent of the Kolakoski sequence exists"
+    authors:
+      - "Johnny Paglino"
+    type: "paper"
+    location: "https://github.com/paglijoh-code/kolakoski-results/tree/main/results/structure/complexity-exponent"
+    relationship: "formalizes"
+    note: >-
+      Theorem 1. The paper is dated December 2026 and is not published. Its Theorem 1 is from the public note
+      at the given location, first public on 22 December 2026. The author's ORCID is 0009-0004-6768-9612. The
+      author of the paper is also the author of this formalization.
+    author_endorsement: "participated"
+  - title: "The complexity of smooth words over binary alphabets"
+    authors:
+      - "J. Cassaigne"
+      - "R. Henry"
+    id: "arXiv:2603.10733"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      Its Section 3 counts the smooth words of each length. Its Theorem 1.40 gives power bounds for the
+      number of words in the sequence if every smooth word occurs in it. That hypothesis is not used here.
+    author_endorsement: "not-contacted"
+  - title: "On the number of C^infinity-words of each length"
+    authors:
+      - "W. D. Weakley"
+    id: "doi:10.1016/0097-3165(89)90076-9"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      J. Combin. Theory Ser. A 51 (1989), 55-62. The source of the method that counts the smooth words.
+  - title: "On the structure of selfgenerating sequences"
+    authors:
+      - "F. M. Dekking"
+    type: "paper"
+    location: "https://gdz.p.sub.uni-goettingen.de/download/pdf/PPN320141322_0010/LOG_0034.pdf"
+    relationship: "background"
+    note: >-
+      Seminaire de theorie des nombres de Bordeaux, 1980-1981, expose 31. Bounds the number of smooth words
+      by a power of the length, and conjectures an asymptotic formula for the sequence itself. That
+      conjecture stays open.
+
+related_formalizations:
+  - id: "https://github.com/paglijoh-code/kolakoski-results"
+    relationship: "adapts"
+    note: >-
+      Folder lean, theorems theorem_one_limits, theorem_one_bounds and theorem_one in CxMain.lean and
+      smooth_exponent in CxFour.lean, by the same author. The proof files here are taken from there. The
+      statement file, the connection to it, and the proof that every smooth word can be continued to the
+      right are new.
+
+status:
+  scope: >-
+    Formalized with full proofs: Theorem 1 of the paper with all its parts; the existence of the limit that
+    defines the upper Banach density; the remark on the words that occur infinitely often; and the existence
+    and uniqueness of the sequence. Not formalized: Corollary 10 of the paper, on the measure centre of a
+    subshift. The theorem does not use it. The value of the exponent stays open.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["Claude (Anthropic)"]
+      framework: "Claude Code"
+      tool_setup: >-
+        AI agents wrote the Lean files from the written proof and checked them with Lean 4.36.0 and
+        Mathlib v4.36.0. The part needed here was then moved to Lean's module system, and the statement
+        file and the documentation were added.
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "subscription-based"
+        hardware: "one local computer for the Lean checks"
+      prompting_notes: >-
+        The agents were asked to formalize the published statement, without sorry, native_decide or added
+        axioms.
+  spend_usd: "subscription-based"
+  notes: >-
+    The result was discovered with AI research tools, directed by the author. The text of the paper was
+    written mainly by AI tools. The Lean files and this metadata were written by AI tools. The author
+    chose the goals and is responsible for the publication.
+
+fidelity:
+  divergences: >-
+    Terms and positions are numbered from 0, in the paper from 1. The upper Banach density is defined as the
+    infimum of nu_w(L)/L over L >= 1, and a theorem shows that it is also the limit; the paper defines it as
+    the limit and remarks that it is the infimum. The pressure is not defined as a separate function: the
+    theorem says that a function f exists which is the limit of the normalized logarithms of the weighted
+    counts for every s >= 0, and these limits determine f there. The number d_K is given by an existence
+    statement, and the first limit in it determines the number. Smooth words are defined by the condition
+    that repeated derivatives reach the empty word and that all words on the way have runs of length at most
+    2. No other divergences are known.
+
+review:
+  status: "agent-reviewed"
+  reviewers: []
+  notes: >-
+    An AI system (Claude) that did not write the Lean files compared every definition and all five statements of
+    Challenge.lean with the paper and found that they agree. It did not check the proof files. No person has checked the proof line by line, and there has been no peer review. AI systems refereed
+    the written proof.
+
+alignment:
+  namespace: "Kolakoski"
+  statements:
+    - source: "Section 1.1, the Kolakoski sequence is well defined"
+      lean: "Kolakoski.existsUnique_isKolakoski"
+      module: "Solution"
+      status: "proved"
+    - source: "Section 1.1, the upper Banach density is a limit and an infimum"
+      lean: "Kolakoski.tendsto_upperBanachDensity"
+      module: "Solution"
+      status: "proved"
+    - source: "Theorem 1, the limits, the bounds, the zero of the pressure, and the comparison with smooth words"
+      lean: "Kolakoski.complexity_exponent"
+      module: "Solution"
+      status: "proved"
+    - source: "Remark after Theorem 1, words of positive density occur infinitely often"
+      lean: "Kolakoski.denseLanguage_subset_recurrentLanguage"
+      module: "Solution"
+      status: "proved"
+    - source: "Remark after Theorem 1, languages between L_+(K) and L(K)"
+      lean: "Kolakoski.intermediate_exponent"
+      module: "Solution"
+      status: "proved"
+
+acknowledgements: >-
+  The project uses Lean 4 and Mathlib. The layout and the check scripts come from the Palomar template.
