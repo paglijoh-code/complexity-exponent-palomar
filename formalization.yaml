@@ -27,12 +27,14 @@ sources:
   - title: "The complexity exponent of the Kolakoski sequence exists"
     authors:
       - "Johnny Paglino"
+    id: "hexagon:2612.09925"
     type: "paper"
-    location: "https://github.com/paglijoh-code/kolakoski-results/tree/main/results/structure/complexity-exponent"
+    location: "https://hexagonmath.org/abs/2612.09925"
     relationship: "formalizes"
     note: >-
-      Theorem 1. The paper is dated December 2026 and is not published. Its Theorem 1 is from the public note
-      at the given location, first public on 22 December 2026. The author's ORCID is 0009-0004-6768-9612. The
+      Theorem 1. The paper was published on Hexagon on 28 December 2026. Its Theorem 1 is from a public note, first
+      public on 22 December 2026 (https://github.com/paglijoh-code/kolakoski-results, folder
+      results/structure/complexity-exponent). The author's ORCID is 0009-0004-6768-9612. The
       author of the paper is also the author of this formalization.
     author_endorsement: "participated"
   - title: "The complexity of smooth words over binary alphabets"
@@ -119,7 +121,8 @@ fidelity:
 
 review:
   status: "agent-reviewed"
-  reviewers: []
+  reviewers:
+    - "Claude (Anthropic), a separate session"
   notes: >-
     An AI system (Claude) that did not write the Lean files compared every definition and all five statements of
     Challenge.lean with the paper and found that they agree. It did not check the proof files. No person has checked the proof line by line, and there has been no peer review. AI systems refereed

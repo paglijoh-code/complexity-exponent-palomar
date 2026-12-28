@@ -40,8 +40,8 @@ In detail, `complexity_exponent` says that there is a real number `d ≥ 0` with
 
 ## The source
 
-Johnny Paglino, *The complexity exponent of the Kolakoski sequence exists*, December 2026, unpublished. Its
-Theorem 1 is from a note that has been public since 22 December 2026:
+Johnny Paglino, *The complexity exponent of the Kolakoski sequence exists*, December 2026,
+[hexagon:2612.09925](https://hexagonmath.org/abs/2612.09925). Its Theorem 1 is from a note that has been public since 22 December 2026:
 <https://github.com/paglijoh-code/kolakoski-results>, folder `results/structure/complexity-exponent`. The numbers
 here are those of the paper.
 
