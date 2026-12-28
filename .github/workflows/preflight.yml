@@ -10,7 +10,7 @@ jobs:
     uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
     with:
       repository: paglijoh-code/complexity-exponent-palomar
-      commit: 3f8d6cd51dbf118b1b3e71615cc018d90657f84d
+      commit: c2a02f2bafd1719f4a56e90e0c698ef12e75ea91
       pipeline_commit: e6254aed82dfc3bace3b4a7109c2c29a1cca56e8
       request_id: preflight001
       mode: full
